@@ -1,7 +1,7 @@
 <details open>
-<summary>🏠 <b>Dashboard</b></summary>
+<summary>🏠 <b>Home</b></summary>
 
-* [Home](Home)
+* [Dashboard](Home)
 </details>
 
 <details open>

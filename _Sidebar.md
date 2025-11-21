@@ -4,12 +4,12 @@
 - [Home](Home)
 </details>
 
-<details open>
+<details>
 <summary>📁 <b>Folder Management</b></summary>
 - [Zip Folders Individually](zip_folders_individually)
 </details>
 
-<details open>
+<details>
 <summary>🔧 <b>File Conversion</b></summary>
 - [PowerPoint to PDF](pptx_to_pdf)
 </details>

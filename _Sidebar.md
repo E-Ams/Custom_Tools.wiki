@@ -1,8 +1,12 @@
 🏠 **Home**
   - [Dashboard](Home)
 
-📁 **Folder Management**
-  - [Zip Folders Individually](zip_folders_individually)
+<details>
+<summary>📁 Folder Management</summary>
+- [Zip Folders Individually](zip_folders_individually)
+
+</details>
 
 🔧 **File Conversion**
   - [PowerPoint to PDF](pptx_to_pdf)
+

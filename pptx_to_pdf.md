@@ -1,7 +1,7 @@
 # PowerPoint to PDF Converter (`pptx_to_pdf.ps1`)
 
 ## Source Code
-`[View Source Code](../tree/main/file_conversion_tools/pptx_to_pdf.ps1)`
+[View Source Code](../tree/main/file_conversion_tools/pptx_to_pdf.ps1)
 
 ## Purpose
 This script automates the process of converting legacy and modern PowerPoint presentation files (`.ppt`, `.pptx`) into PDF format. It is designed to handle bulk operations involving nested directories. The script preserves the folder structure of the source directory when saving the PDFs to the destination directory.

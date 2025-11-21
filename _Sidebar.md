@@ -1,4 +1,4 @@
-<details {{#contains page.url "Home"}}open{{/contains}}>
+<details>
 <summary>🏠 <b>Home</b></summary>
 <ul>
 <li><a href="https://github.com/E-Ams/Script_Toolbox/wiki/Home">Dashboard</a></li>

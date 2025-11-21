@@ -1,4 +1,4 @@
-<details>
+<details open>
 <summary>🏠 <b>Home</b></summary>
 
 - [Home](Home)

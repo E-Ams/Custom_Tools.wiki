@@ -1,11 +1,11 @@
-<details open>
+<details>
 <summary>🏠 <b>Home</b></summary>
 <ul>
 <li><a href="https://github.com/E-Ams/Script_Toolbox/wiki/Home">Dashboard</a></li>
 </ul>
 </details>
 
-<details>
+<details open>
 <summary>📁 <b>Folder Management</b></summary>
 <ul>
 <li><a href="https://github.com/E-Ams/Script_Toolbox/wiki/zip_folders_individually">Zip Folders Individually</a></li>

@@ -4,7 +4,7 @@
 
 <br>
 
-Developed by **E-Ams** | Licensed under [MIT](https://github.com/E-Ams/Script_Toolbox/LICENCE)
+Developed by **E-Ams** | Licensed under [MIT](https://github.com/E-Ams/Script_Toolbox/LICENSE)
 <br>
 *Documentation Last Updated: 2025*
 

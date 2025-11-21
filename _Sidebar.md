@@ -1,8 +1,8 @@
-- 🏠 **Home**
-  - [Welcome](Home)
+🏠 **Home**
+  - [Dashboard](Home)
 
-- 📁 **Folder Management**
+📁 **Folder Management**
   - [Zip Folders Individually](zip_folders_individually)
 
-- 🔧 **File Conversion**
+🔧 **File Conversion**
   - [PowerPoint to PDF](pptx_to_pdf)

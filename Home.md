@@ -12,5 +12,5 @@ The following software is required to run **any** tool in this repository:
 
 | Name | Description | Dependencies |
 | :--- | :--- | :--- |
-| [[pptx-to-pdf|conversion_tools/pptx_to_pdf]] | recursively scans a directory for `.ppt` and `.pptx` files and converts them to PDF, mirroring the source folder structure in the destination. | Microsoft PowerPoint (Desktop App) |
+| [[pptx-to-pdf]] | recursively scans a directory for `.ppt` and `.pptx` files and converts them to PDF, mirroring the source folder structure in the destination. | Microsoft PowerPoint (Desktop App) |
 | [Zip-Folders-Individually](/compression_tools/zip_folders_individually) | Scans a specific directory and compresses each immediate sub-folder into its own independent `.zip` archive. | 7-Zip |

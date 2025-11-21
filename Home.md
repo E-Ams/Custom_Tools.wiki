@@ -1,4 +1,8 @@
-## Script Toolbox Repository :toolbox:
+# Script Toolbox Repository :toolbox:
+![GitHub language count](https://img.shields.io/github/languages/count/E-Ams/Script_Toolbox)
+![GitHub top language](https://img.shields.io/github/languages/top/E-Ams/Script_Toolbox?color=yellow)
+>This is still a work in progress. I'm only working on it for fun as a hobby.
+
 
 Welcome to the documentation for my collection of custom automation scripts and tools. These tools are designed to streamline various administrative and file management tasks.
 

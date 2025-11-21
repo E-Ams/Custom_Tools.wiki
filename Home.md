@@ -8,7 +8,7 @@ The following software is required to run **any** tool in this repository:
 * **Operating System**: Microsoft Windows 10 or 11.
 * **Environment**: Windows PowerShell 5.1 or later.
 
-## Available Tools
+## Available Tool
 
 | Name | Description | Dependencies |
 | :--- | :--- | :--- |

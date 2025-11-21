@@ -1,4 +1,5 @@
-# Individual Folder Zipper (`Zip_Folders_Individually.ps1`)
+## Source Code
+[zip_folders_individually.ps1](../tree/main/folder_management_tools/zip_folders_individually.ps1)
 
 ## Tool Purpose
 This script simplifies the archiving process by taking a parent directory and compressing every immediate sub-folder into its own distinct `.zip` file. This is useful when you need to archive multiple projects simultaneously but keep them separate, rather than combining them into one large archive.

@@ -1,16 +1,16 @@
-# PowerPoint to PDF Converter (`pptx_to_pdf.ps1`)
-[View Source Code](../tree/main/file_conversion_tools/pptx_to_pdf.ps1)
+## Source Code :open_file_folder:
+>:link: [pptx_to_pdf.ps1](../tree/main/file_conversion_tools/pptx_to_pdf.ps1)
 
-## Purpose
+## Purpose :bulb:
 This script automates the process of converting legacy and modern PowerPoint presentation files (`.ppt`, `.pptx`) into PDF format. It is designed to handle bulk operations involving nested directories. The script preserves the folder structure of the source directory when saving the PDFs to the destination directory.
 
-## Prerequisites
+## Prerequisites :pushpin:
 * Microsoft PowerPoint must be installed and activated on the machine running the script, as it utilizes the PowerPoint COM object (`PowerPoint.Application`) to perform the conversion.
 
-## Configuration
+## Configuration :memo:
 No manual code configuration is required. The script runs interactively.
 
-## Usage
+## Usage :computer:
 1.  **Run the Script**: Execute `pptx_to_pdf.ps1` in PowerShell.
 2.  **Source Directory**: When prompted, paste the full path to the folder containing your PowerPoint files.
     >*Note:* The script creates a recursive list, so it will find files deep inside sub-folders.

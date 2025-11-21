@@ -1,21 +1,17 @@
 <details open>
-<summary>🏠 <b>Home</b></summary>
-<ul>
-<li><a href="https://github.com/E-Ams/Script_Toolbox/wiki/Home">Dashboard</a></li>
-</ul>
+<summary>🏠 <b>Dashboard</b></summary>
+
+* [Home](Home)
 </details>
 
-<details>
+<details open>
 <summary>📁 <b>Folder Management</b></summary>
-<ul>
-<li><a href="https://github.com/E-Ams/Script_Toolbox/wiki/zip_folders_individually">Zip Folders Individually</a></li>
-</ul>
+
+* [Zip Folders Individually](zip_folders_individually)
 </details>
 
-<details>
+<details open>
 <summary>🔧 <b>File Conversion</b></summary>
-<ul>
-<li><a href="https://github.com/E-Ams/Script_Toolbox/wiki/pptx_to_pdf">PowerPoint to PDF</a></li>
-</ul>
-</details>
 
+* [PowerPoint to PDF](pptx_to_pdf)
+</details>

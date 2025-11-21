@@ -1,7 +1,9 @@
-🏠 <b>Home</b>
-<ul style="list-style: none; padding-left: 15px;">
-<li><a href="https://github.com/E-Ams/Script_Toolbox/wiki/Home" style="color: inherit; text-decoration: none;">Dashboard</a></li>
+<details open>
+<summary>🏠 <b>Home</b></summary>
+<ul>
+<li><a href="https://github.com/E-Ams/Script_Toolbox/wiki/Home">Dashboard</a></li>
 </ul>
+</details>
 
 <details>
 <summary>📁 <b>Folder Management</b></summary>

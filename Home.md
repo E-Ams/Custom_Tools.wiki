@@ -1,13 +1,16 @@
-# Welcome to the Custom Tools Wiki
+# Welcome to the Custom Tools Repository
 
-This repository contains PowerShell scripts designed to streamline daily file management and conversion tasks.
+Welcome to the documentation for my collection of custom automation scripts and tools. These tools are designed to streamline various administrative and file management tasks.
+
+## Global Dependencies
+The following software is required to run **any** tool in this repository:
+
+* **Operating System**: Microsoft Windows 10 or 11.
+* **Environment**: Windows PowerShell 5.1 or later.
 
 ## Available Tools
 
-| Tool Name | Description | Dependencies |
+| Name | Description | Dependencies |
 | :--- | :--- | :--- |
-| **[Zip Folders Individually](Zip-Folders-Individually)** | Compresses sub-directories into separate ZIP archives. | 7-Zip |
-| **[PPTX to PDF Converter](PPTX-to-PDF-Converter)** | Bulk converts PowerPoint files to PDF while maintaining folder structure. | MS PowerPoint |
-
-## General Usage
-To run these scripts, ensure you have PowerShell execution policies set to allow script execution.
+| [[pptx_to_pdf]] | recursively scans a directory for `.ppt` and `.pptx` files and converts them to PDF, mirroring the source folder structure in the destination. | Microsoft PowerPoint (Desktop App) |
+| [[Zip_Folders_Individually]] | Scans a specific directory and compresses each immediate sub-folder into its own independent `.zip` archive. | 7-Zip |

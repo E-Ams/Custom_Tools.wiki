@@ -5,7 +5,7 @@
 </ul>
 </details>
 
-<details>
+<details {{#contains page.url "zip_folders"}}open{{/contains}}>
 <summary>📁 <b>Folder Management</b></summary>
 <ul>
 <li><a href="https://github.com/E-Ams/Script_Toolbox/wiki/zip_folders_individually">Zip Folders Individually</a></li>

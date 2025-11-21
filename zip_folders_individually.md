@@ -1,13 +1,13 @@
 ## Source Code
 [zip_folders_individually.ps1](../tree/main/folder_management_tools/zip_folders_individually.ps1)
 
-## Tool Purpose
+## Purpose
 This script simplifies the archiving process by taking a parent directory and compressing every immediate sub-folder into its own distinct `.zip` file. This is useful when you need to archive multiple projects simultaneously but keep them separate, rather than combining them into one large archive.
 
-## Tool Prerequisites
+## Prerequisites
 * **7-Zip** must be installed on the system.
 
-## Tool Configuration
+## Configuration
 **Important:** Before running the script for the first time, you must ensure the script knows where 7-Zip is installed.
 
 1.  Open `Zip_Folders_Individually.ps1` in a text editor (like Notepad or VS Code).
@@ -20,9 +20,9 @@ This script simplifies the archiving process by taking a parent directory and co
     ```
 3.  Ensure `$7zipPath` points to the correct location of `7z.exe` on your computer.
 
-## Tool Usage
+## Usage
 1.  **Run the Script**: Execute `Zip_Folders_Individually.ps1` in PowerShell.
-    * *Check:* If 7-Zip is not found at the configured path, the script will alert you and exit.
+    >*Check:* If 7-Zip is not found at the configured path, the script will alert you and exit.
 2.  **Target Directory**: When prompted, paste the full path of the directory containing the folders you wish to compress.
 3.  **Review**: The script will generate a visual list (tree structure) of the folders it intends to compress.
 4.  **Confirmation**: Select **Yes** to proceed.
